@@ -1,0 +1,722 @@
+[
+  {
+    "_id": "R001",
+    "delivery_id": "D001",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 75,
+    "cost_inr": 90
+  },
+  {
+    "_id": "R002",
+    "delivery_id": "D002",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 80,
+    "cost_inr": 155
+  },
+  {
+    "_id": "R003",
+    "delivery_id": "D003",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 85,
+    "cost_inr": 100
+  },
+  {
+    "_id": "R004",
+    "delivery_id": "D004",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 75,
+    "cost_inr": 165
+  },
+  {
+    "_id": "R005",
+    "delivery_id": "D005",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 80,
+    "cost_inr": 110
+  },
+  {
+    "_id": "R006",
+    "delivery_id": "D006",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 85,
+    "cost_inr": 150
+  },
+  {
+    "_id": "R007",
+    "delivery_id": "D007",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 75,
+    "cost_inr": 95
+  },
+  {
+    "_id": "R008",
+    "delivery_id": "D008",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-08T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 80,
+    "cost_inr": 160
+  },
+  {
+    "_id": "R009",
+    "delivery_id": "D009",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 105
+  },
+  {
+    "_id": "R010",
+    "delivery_id": "D010",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 170
+  },
+  {
+    "_id": "R011",
+    "delivery_id": "D011",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 90
+  },
+  {
+    "_id": "R012",
+    "delivery_id": "D012",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 155
+  },
+  {
+    "_id": "R013",
+    "delivery_id": "D013",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 100
+  },
+  {
+    "_id": "R014",
+    "delivery_id": "D014",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 165
+  },
+  {
+    "_id": "R015",
+    "delivery_id": "D015",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 110
+  },
+  {
+    "_id": "R016",
+    "delivery_id": "D016",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 150
+  },
+  {
+    "_id": "R017",
+    "delivery_id": "D017",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 95
+  },
+  {
+    "_id": "R018",
+    "delivery_id": "D018",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 160
+  },
+  {
+    "_id": "R019",
+    "delivery_id": "D019",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 105
+  },
+  {
+    "_id": "R020",
+    "delivery_id": "D020",
+    "hub_id": "H01",
+    "delivery_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 170
+  },
+  {
+    "_id": "R021",
+    "delivery_id": "D021",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 75,
+    "cost_inr": 100
+  },
+  {
+    "_id": "R022",
+    "delivery_id": "D022",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 80,
+    "cost_inr": 165
+  },
+  {
+    "_id": "R023",
+    "delivery_id": "D023",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 85,
+    "cost_inr": 110
+  },
+  {
+    "_id": "R024",
+    "delivery_id": "D024",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 75,
+    "cost_inr": 175
+  },
+  {
+    "_id": "R025",
+    "delivery_id": "D025",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 120
+  },
+  {
+    "_id": "R026",
+    "delivery_id": "D026",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 160
+  },
+  {
+    "_id": "R027",
+    "delivery_id": "D027",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 105
+  },
+  {
+    "_id": "R028",
+    "delivery_id": "D028",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-08T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 170
+  },
+  {
+    "_id": "R029",
+    "delivery_id": "D029",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 115
+  },
+  {
+    "_id": "R030",
+    "delivery_id": "D030",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 180
+  },
+  {
+    "_id": "R031",
+    "delivery_id": "D031",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 100
+  },
+  {
+    "_id": "R032",
+    "delivery_id": "D032",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 165
+  },
+  {
+    "_id": "R033",
+    "delivery_id": "D033",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 110
+  },
+  {
+    "_id": "R034",
+    "delivery_id": "D034",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 175
+  },
+  {
+    "_id": "R035",
+    "delivery_id": "D035",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 120
+  },
+  {
+    "_id": "R036",
+    "delivery_id": "D036",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 160
+  },
+  {
+    "_id": "R037",
+    "delivery_id": "D037",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 105
+  },
+  {
+    "_id": "R038",
+    "delivery_id": "D038",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 170
+  },
+  {
+    "_id": "R039",
+    "delivery_id": "D039",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 115
+  },
+  {
+    "_id": "R040",
+    "delivery_id": "D040",
+    "hub_id": "H02",
+    "delivery_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 180
+  },
+  {
+    "_id": "R041",
+    "delivery_id": "D041",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-01T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 75,
+    "cost_inr": 110
+  },
+  {
+    "_id": "R042",
+    "delivery_id": "D042",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-02T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 80,
+    "cost_inr": 175
+  },
+  {
+    "_id": "R043",
+    "delivery_id": "D043",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-03T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 120
+  },
+  {
+    "_id": "R044",
+    "delivery_id": "D044",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-04T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 185
+  },
+  {
+    "_id": "R045",
+    "delivery_id": "D045",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-05T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 130
+  },
+  {
+    "_id": "R046",
+    "delivery_id": "D046",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-06T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 170
+  },
+  {
+    "_id": "R047",
+    "delivery_id": "D047",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-07T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 115
+  },
+  {
+    "_id": "R048",
+    "delivery_id": "D048",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-08T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 180
+  },
+  {
+    "_id": "R049",
+    "delivery_id": "D049",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-09T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 125
+  },
+  {
+    "_id": "R050",
+    "delivery_id": "D050",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-10T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 190
+  },
+  {
+    "_id": "R051",
+    "delivery_id": "D051",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-11T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 110
+  },
+  {
+    "_id": "R052",
+    "delivery_id": "D052",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-12T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 175
+  },
+  {
+    "_id": "R053",
+    "delivery_id": "D053",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-13T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 120
+  },
+  {
+    "_id": "R054",
+    "delivery_id": "D054",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 185
+  },
+  {
+    "_id": "R055",
+    "delivery_id": "D055",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-15T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 130
+  },
+  {
+    "_id": "R056",
+    "delivery_id": "D056",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-16T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 170
+  },
+  {
+    "_id": "R057",
+    "delivery_id": "D057",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-17T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 45,
+    "cost_inr": 115
+  },
+  {
+    "_id": "R058",
+    "delivery_id": "D058",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-18T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 50,
+    "cost_inr": 180
+  },
+  {
+    "_id": "R059",
+    "delivery_id": "D059",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-19T00:00:00Z"
+    },
+    "vehicle": "Bike",
+    "planned_min": 60,
+    "actual_min": 55,
+    "cost_inr": 125
+  },
+  {
+    "_id": "R060",
+    "delivery_id": "D060",
+    "hub_id": "H03",
+    "delivery_date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "vehicle": "Van",
+    "planned_min": 60,
+    "actual_min": 60,
+    "cost_inr": 190
+  }
+]
